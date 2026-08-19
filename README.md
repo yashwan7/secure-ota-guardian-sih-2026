@@ -368,12 +368,12 @@ secure-ota-guardian-sih-2026/
 
 Build a cyber-resilient firmware lifecycle platform that:
 
-- 🔐 Securely verifies firmware before execution
-- ❤️ Validates firmware health after boot
-- ↩️ Automatically rolls back failed updates
-- 🛡️ Places recovered devices into Safe Operational Mode
-- 🚨 Stops faulty releases from spreading across the fleet
-- 🌐 Enables controlled, staged firmware deployment
+-  Securely verifies firmware before execution
+-  Validates firmware health after boot
+-  Automatically rolls back failed updates
+-  Places recovered devices into Safe Operational Mode
+-  Stops faulty releases from spreading across the fleet
+-  Enables controlled, staged firmware deployment
 ```
 
 ---
