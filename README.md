@@ -363,21 +363,18 @@ secure-ota-guardian-sih-2026/
 
 ##  Project Goal
 
-```text
-             TRUST
-               +
-            HEALTH
-               +
-           RECOVERY
-               +
-         FLEET CONTROL
-               │
-               ▼
-      RESILIENT EMBEDDED
-         INFRASTRUCTURE
-```
 
 > **Secure the update. Validate the firmware. Recover the device. Protect the fleet.**
+
+Build a cyber-resilient firmware lifecycle platform that:
+
+- 🔐 Securely verifies firmware before execution
+- ❤️ Validates firmware health after boot
+- ↩️ Automatically rolls back failed updates
+- 🛡️ Places recovered devices into Safe Operational Mode
+- 🚨 Stops faulty releases from spreading across the fleet
+- 🌐 Enables controlled, staged firmware deployment
+```
 
 ---
 
